@@ -15,13 +15,13 @@
         <h1>Jogo da Advinhação</h1>
         <p>Advinhe o Número entre 0 e 10</p>
         <form>
-            <input type="number" min="1" max="10">
+            <input type="number" min="1" max="10" id="inputNumero">
             <button onclick="proximo(event)">Tentar</button>
         </form>
     </main>
 
     <main id="tela-resultado" class="hide">
-        <h1>Acertou em 3 Tentativas!</h1>
+        <h1>Acertou em  Tentativas!</h1>
         <button id="btnJogarNovamente" onclick="voltar(event)">Jogar novamente</button>
     </main>
 
